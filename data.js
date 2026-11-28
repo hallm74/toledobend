@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.36,
+      "level": 167.35,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-11-28T16:45:00+00:00",
+      "observedAt": "2026-11-28T17:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-11-28T17:05:02.124Z",
+    "checkedAt": "2026-11-28T18:07:18.425Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-11-28T17:05:02.000Z",
+  "weatherObservedAt": "2026-11-28T18:07:18.000Z",
   "currentWeather": {
-    "temp": 63.95,
-    "feels_like": 62.96,
-    "description": "scattered clouds",
-    "wind_speed": 7.45,
-    "wind_deg": 176,
-    "gust": 17.67,
+    "temp": 65.98,
+    "feels_like": 65.19,
+    "description": "overcast clouds",
+    "wind_speed": 8.37,
+    "wind_deg": 188,
+    "gust": 19.69,
     "sunrise": "06:52 AM",
     "sunset": "05:12 PM",
     "dayOrNight": "day",
     "humidity": 62,
-    "uv_index": 3.07,
-    "pressure": 1017,
+    "uv_index": 3.66,
+    "pressure": 1016,
     "moon_phase": 0.66,
     "visibility": 10000,
-    "dew_point": 50.68
+    "dew_point": 52.61
   },
   "fiveDayWeather": [
     {
@@ -110,10 +110,10 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1017,
-    1017,
+    1016,
     1016,
     1015,
+    1014,
     1013,
     1011
   ],
