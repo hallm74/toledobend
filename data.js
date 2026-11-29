@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.64,
+      "level": 167.6,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-11-29T21:45:00+00:00",
+      "observedAt": "2026-11-29T22:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-11-29T22:06:19.540Z",
+    "checkedAt": "2026-11-29T23:06:04.709Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-11-29T22:06:20.000Z",
+  "weatherObservedAt": "2026-11-29T23:06:05.000Z",
   "currentWeather": {
-    "temp": 62.01,
-    "feels_like": 59.97,
+    "temp": 59.23,
+    "feels_like": 57.07,
     "description": "overcast clouds",
-    "wind_speed": 14.38,
-    "wind_deg": 323,
-    "gust": 29.19,
+    "wind_speed": 11.9,
+    "wind_deg": 324,
+    "gust": 24,
     "sunrise": "06:53 AM",
     "sunset": "05:12 PM",
     "dayOrNight": "day",
-    "humidity": 44,
-    "uv_index": 0.5,
-    "pressure": 1015,
+    "humidity": 47,
+    "uv_index": 0,
+    "pressure": 1016,
     "moon_phase": 0.7,
     "visibility": 10000,
-    "dew_point": 39.87
+    "dew_point": 39.04
   },
   "fiveDayWeather": [
     {
@@ -118,11 +118,11 @@ const data = {
     }
   ],
   "barometricPressureHistory": [
-    1015,
-    1015,
+    1016,
     1016,
     1017,
     1018,
+    1019,
     1021
   ],
   "fishingReport": {
