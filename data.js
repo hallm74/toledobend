@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.25,
+      "level": 167.28,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-11-29T03:00:00+00:00",
+      "observedAt": "2026-11-29T04:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-11-29T03:08:41.460Z",
+    "checkedAt": "2026-11-29T04:07:48.316Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-11-29T03:08:41.000Z",
+  "weatherObservedAt": "2026-11-29T04:07:48.000Z",
   "currentWeather": {
-    "temp": 61.66,
-    "feels_like": 61.75,
-    "description": "few clouds",
-    "wind_speed": 10,
-    "wind_deg": 168,
-    "gust": 18.7,
+    "temp": 61.77,
+    "feels_like": 61.93,
+    "description": "overcast clouds",
+    "wind_speed": 10.38,
+    "wind_deg": 173,
+    "gust": 19.57,
     "sunrise": "06:52 AM",
     "sunset": "05:12 PM",
     "dayOrNight": "night",
-    "humidity": 90,
+    "humidity": 91,
     "uv_index": 0,
-    "pressure": 1011,
+    "pressure": 1010,
     "moon_phase": 0.66,
     "visibility": 10000,
-    "dew_point": 58.71
+    "dew_point": 59.13
   },
   "fiveDayWeather": [
     {
@@ -110,17 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1011,
-    1011,
-    1011,
+    1010,
+    1010,
     1010,
     1009,
-    1008
+    1008,
+    1007
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-11-29T03:08:44.301Z"
+    "checkedAt": "2026-11-29T04:07:51.089Z"
   }
 };
