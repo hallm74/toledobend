@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.6,
+      "level": 167.53,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-11-29T22:45:00+00:00",
+      "observedAt": "2026-11-30T00:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-11-29T23:06:04.709Z",
+    "checkedAt": "2026-11-30T00:20:19.534Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-11-29T23:06:05.000Z",
+  "weatherObservedAt": "2026-11-30T00:20:20.000Z",
   "currentWeather": {
-    "temp": 59.23,
-    "feels_like": 57.07,
+    "temp": 56.97,
+    "feels_like": 54.81,
     "description": "overcast clouds",
-    "wind_speed": 11.9,
-    "wind_deg": 324,
-    "gust": 24,
+    "wind_speed": 11.21,
+    "wind_deg": 325,
+    "gust": 22.08,
     "sunrise": "06:53 AM",
     "sunset": "05:12 PM",
-    "dayOrNight": "day",
-    "humidity": 47,
+    "dayOrNight": "night",
+    "humidity": 52,
     "uv_index": 0,
-    "pressure": 1016,
+    "pressure": 1018,
     "moon_phase": 0.7,
     "visibility": 10000,
-    "dew_point": 39.04
+    "dew_point": 39.54
   },
   "fiveDayWeather": [
     {
@@ -108,22 +108,14 @@ const data = {
       "visibility": "Unavailable"
     }
   ],
-  "weatherAlerts": [
-    {
-      "event": "Wind Advisory",
-      "start": "2:00:00 PM",
-      "end": "12:00:00 AM",
-      "description": "* WHAT...West winds 15 to 25 mph with gusts up to 30 mph expected.\n\n* WHERE...Hardin, Northern Jasper, Northern Newton, Southern Jasper,\nSouthern Newton, and Tyler Counties.\n\n* WHEN...From 8 AM this morning to 6 PM CST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-      "sender": "NWS Lake Charles LA"
-    }
-  ],
+  "weatherAlerts": [],
   "barometricPressureHistory": [
-    1016,
-    1016,
-    1017,
+    1018,
+    1018,
     1018,
     1019,
-    1021
+    1020,
+    1022
   ],
   "fishingReport": {
     "date": "Unavailable",
