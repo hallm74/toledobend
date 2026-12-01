@@ -6,30 +6,30 @@ const data = {
       "level": 167.25,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-01T17:00:00+00:00",
+      "observedAt": "2026-12-01T18:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-01T17:08:41.013Z",
+    "checkedAt": "2026-12-01T18:11:44.884Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-01T17:08:41.000Z",
+  "weatherObservedAt": "2026-12-01T18:11:45.000Z",
   "currentWeather": {
-    "temp": 59.16,
-    "feels_like": 57.74,
+    "temp": 62.83,
+    "feels_like": 61.36,
     "description": "clear sky",
-    "wind_speed": 6.6,
-    "wind_deg": 170,
-    "gust": 16.51,
+    "wind_speed": 6.31,
+    "wind_deg": 178,
+    "gust": 16.06,
     "sunrise": "06:55 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "day",
-    "humidity": 63,
-    "uv_index": 3.09,
-    "pressure": 1022,
+    "humidity": 54,
+    "uv_index": 3.67,
+    "pressure": 1021,
     "moon_phase": 0.75,
     "visibility": 10000,
-    "dew_point": 46.6
+    "dew_point": 45.97
   },
   "fiveDayWeather": [
     {
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1015,
       "moon_phase": 0.83,
       "dew_point": 68.27,
-      "visibility": 8968
+      "visibility": 8652
     },
     {
       "date": "Friday",
@@ -108,19 +108,27 @@ const data = {
       "visibility": "Unavailable"
     }
   ],
-  "weatherAlerts": [],
+  "weatherAlerts": [
+    {
+      "event": "Dense Fog Advisory",
+      "start": "6:00:00 AM",
+      "end": "3:00:00 PM",
+      "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of central, south central, southwest, and west\ncentral Louisiana and southeast Texas.\n\n* WHEN...From midnight tonight to 9 AM CST Wednesday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
+      "sender": "NWS Lake Charles LA"
+    }
+  ],
   "barometricPressureHistory": [
-    1022,
-    1022,
+    1021,
     1021,
     1020,
     1020,
+    1019,
     1019
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-01T17:08:42.848Z"
+    "checkedAt": "2026-12-01T18:11:47.935Z"
   }
 };
