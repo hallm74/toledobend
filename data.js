@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.3,
+      "level": 167.31,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-02T17:00:00+00:00",
+      "observedAt": "2026-12-02T18:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-02T17:07:43.022Z",
+    "checkedAt": "2026-12-02T18:11:18.691Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-02T17:07:43.000Z",
+  "weatherObservedAt": "2026-12-02T18:11:19.000Z",
   "currentWeather": {
-    "temp": 60.98,
-    "feels_like": 60.58,
-    "description": "scattered clouds",
-    "wind_speed": 5.39,
-    "wind_deg": 141,
-    "gust": 14.23,
+    "temp": 64.27,
+    "feels_like": 63.88,
+    "description": "broken clouds",
+    "wind_speed": 6.06,
+    "wind_deg": 145,
+    "gust": 15.61,
     "sunrise": "06:56 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "day",
-    "humidity": 81,
-    "uv_index": 2.55,
-    "pressure": 1022,
+    "humidity": 74,
+    "uv_index": 3.51,
+    "pressure": 1021,
     "moon_phase": 0.8,
     "visibility": 10000,
-    "dew_point": 55.11
+    "dew_point": 55.81
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1013,
       "moon_phase": 0.83,
       "dew_point": 69.13,
-      "visibility": 8917
+      "visibility": 8685
     },
     {
       "date": "Friday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1017,
       "moon_phase": 0.87,
       "dew_point": 62.89,
-      "visibility": 6563
+      "visibility": 6795
     },
     {
       "date": "Saturday",
@@ -110,10 +110,10 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1022,
-    1022,
+    1021,
     1021,
     1020,
+    1019,
     1019,
     1018
   ],
@@ -121,6 +121,6 @@ const data = {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-02T17:07:45.068Z"
+    "checkedAt": "2026-12-02T18:11:21.466Z"
   }
 };
