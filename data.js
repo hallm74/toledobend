@@ -6,30 +6,30 @@ const data = {
       "level": 167.31,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-02T14:00:00+00:00",
+      "observedAt": "2026-12-02T15:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-02T14:09:28.784Z",
+    "checkedAt": "2026-12-02T15:07:28.682Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-02T14:09:29.000Z",
+  "weatherObservedAt": "2026-12-02T15:07:29.000Z",
   "currentWeather": {
-    "temp": 46.72,
-    "feels_like": 44.28,
+    "temp": 50.56,
+    "feels_like": 49.78,
     "description": "overcast clouds",
-    "wind_speed": 5.14,
-    "wind_deg": 137,
-    "gust": 9.35,
+    "wind_speed": 3.94,
+    "wind_deg": 139,
+    "gust": 9.89,
     "sunrise": "06:56 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "day",
-    "humidity": 96,
-    "uv_index": 0.2,
+    "humidity": 95,
+    "uv_index": 0.82,
     "pressure": 1021,
     "moon_phase": 0.8,
     "visibility": 10000,
-    "dew_point": 45.64
+    "dew_point": 49.19
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1013,
       "moon_phase": 0.83,
       "dew_point": 69.13,
-      "visibility": 9670
+      "visibility": 9458
     },
     {
       "date": "Friday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1017,
       "moon_phase": 0.87,
       "dew_point": 62.89,
-      "visibility": 6544
+      "visibility": 6382
     },
     {
       "date": "Saturday",
@@ -108,27 +108,19 @@ const data = {
       "visibility": "Unavailable"
     }
   ],
-  "weatherAlerts": [
-    {
-      "event": "Dense Fog Advisory",
-      "start": "6:00:00 AM",
-      "end": "3:00:00 PM",
-      "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of central, south central, southwest, and west\ncentral Louisiana and southeast Texas.\n\n* WHEN...Until 9 AM CST Wednesday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
-      "sender": "NWS Lake Charles LA"
-    }
-  ],
+  "weatherAlerts": [],
   "barometricPressureHistory": [
     1021,
     1021,
     1021,
-    1021,
     1020,
+    1019,
     1019
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-02T14:09:30.682Z"
+    "checkedAt": "2026-12-02T15:07:30.910Z"
   }
 };
