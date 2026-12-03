@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.28,
+      "level": 167.31,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-03T11:00:00+00:00",
+      "observedAt": "2026-12-03T12:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-03T11:09:03.992Z",
+    "checkedAt": "2026-12-03T12:12:51.921Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-03T11:09:04.000Z",
+  "weatherObservedAt": "2026-12-03T12:12:52.000Z",
   "currentWeather": {
-    "temp": 62.26,
-    "feels_like": 62.6,
+    "temp": 61.83,
+    "feels_like": 62.22,
     "description": "heavy intensity rain",
-    "wind_speed": 10.51,
-    "wind_deg": 141,
-    "gust": 19.89,
+    "wind_speed": 11.16,
+    "wind_deg": 140,
+    "gust": 21.34,
     "sunrise": "06:56 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "night",
-    "humidity": 94,
+    "humidity": 96,
     "uv_index": 0,
     "pressure": 1015,
     "moon_phase": 0.83,
-    "visibility": 4994,
-    "dew_point": 60.51
+    "visibility": 6276,
+    "dew_point": 60.67
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1017,
       "moon_phase": 0.87,
       "dew_point": 67.21,
-      "visibility": 6304
+      "visibility": 6513
     },
     {
       "date": "Saturday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1017,
       "moon_phase": 0.9,
       "dew_point": 70.14,
-      "visibility": 7332
+      "visibility": 6932
     },
     {
       "date": "Sunday",
@@ -115,12 +115,12 @@ const data = {
     1015,
     1015,
     1015,
-    1015
+    1014
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-03T11:09:05.815Z"
+    "checkedAt": "2026-12-03T12:12:53.335Z"
   }
 };
