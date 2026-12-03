@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.31,
+      "level": 167.37,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-03T12:00:00+00:00",
+      "observedAt": "2026-12-03T13:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-03T12:12:51.921Z",
+    "checkedAt": "2026-12-03T13:08:54.647Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-03T12:12:52.000Z",
+  "weatherObservedAt": "2026-12-03T13:08:55.000Z",
   "currentWeather": {
-    "temp": 61.83,
-    "feels_like": 62.22,
-    "description": "heavy intensity rain",
-    "wind_speed": 11.16,
-    "wind_deg": 140,
-    "gust": 21.34,
+    "temp": 62.58,
+    "feels_like": 63.1,
+    "description": "moderate rain",
+    "wind_speed": 11.23,
+    "wind_deg": 143,
+    "gust": 21.5,
     "sunrise": "06:56 AM",
     "sunset": "05:11 PM",
-    "dayOrNight": "night",
-    "humidity": 96,
+    "dayOrNight": "day",
+    "humidity": 97,
     "uv_index": 0,
     "pressure": 1015,
     "moon_phase": 0.83,
-    "visibility": 6276,
-    "dew_point": 60.67
+    "visibility": 6462,
+    "dew_point": 61.72
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1017,
       "moon_phase": 0.87,
       "dew_point": 67.21,
-      "visibility": 6513
+      "visibility": 6337
     },
     {
       "date": "Saturday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1017,
       "moon_phase": 0.9,
       "dew_point": 70.14,
-      "visibility": 6932
+      "visibility": 6865
     },
     {
       "date": "Sunday",
@@ -114,13 +114,13 @@ const data = {
     1015,
     1015,
     1015,
-    1015,
-    1014
+    1014,
+    1013
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-03T12:12:53.335Z"
+    "checkedAt": "2026-12-03T13:08:56.423Z"
   }
 };
