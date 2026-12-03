@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.36,
+      "level": 167.34,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-03T17:00:00+00:00",
+      "observedAt": "2026-12-03T18:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-03T17:08:27.129Z",
+    "checkedAt": "2026-12-03T18:10:00.952Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-03T17:08:27.000Z",
+  "weatherObservedAt": "2026-12-03T18:10:01.000Z",
   "currentWeather": {
-    "temp": 69.35,
-    "feels_like": 70.5,
-    "description": "overcast clouds",
-    "wind_speed": 10.78,
-    "wind_deg": 148,
-    "gust": 21.12,
+    "temp": 71.91,
+    "feels_like": 73.22,
+    "description": "light rain",
+    "wind_speed": 12.33,
+    "wind_deg": 159,
+    "gust": 24.11,
     "sunrise": "06:56 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "day",
-    "humidity": 96,
-    "uv_index": 0.74,
-    "pressure": 1014,
+    "humidity": 94,
+    "uv_index": 0.97,
+    "pressure": 1013,
     "moon_phase": 0.83,
-    "visibility": 10000,
-    "dew_point": 68.16
+    "visibility": 9973,
+    "dew_point": 70.09
   },
   "fiveDayWeather": [
     {
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1017,
       "moon_phase": 0.9,
       "dew_point": 70.41,
-      "visibility": 5762
+      "visibility": 5530
     },
     {
       "date": "Sunday",
@@ -110,17 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1014,
-    1014,
-    1014,
+    1013,
+    1013,
     1013,
     1012,
+    1011,
     1011
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-03T17:08:28.870Z"
+    "checkedAt": "2026-12-03T18:10:03.722Z"
   }
 };
