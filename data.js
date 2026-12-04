@@ -3,24 +3,24 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.46,
+      "level": 167.43,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-04T03:00:00+00:00",
+      "observedAt": "2026-12-04T03:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-04T03:09:00.882Z",
+    "checkedAt": "2026-12-04T04:06:55.785Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-04T03:09:01.000Z",
+  "weatherObservedAt": "2026-12-04T04:06:56.000Z",
   "currentWeather": {
-    "temp": 72.57,
-    "feels_like": 74.08,
-    "description": "light rain",
-    "wind_speed": 10.92,
-    "wind_deg": 186,
-    "gust": 21.16,
+    "temp": 72.73,
+    "feels_like": 74.26,
+    "description": "moderate rain",
+    "wind_speed": 11.59,
+    "wind_deg": 188,
+    "gust": 22.24,
     "sunrise": "06:56 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "night",
@@ -28,8 +28,8 @@ const data = {
     "uv_index": 0,
     "pressure": 1013,
     "moon_phase": 0.83,
-    "visibility": 7061,
-    "dew_point": 71.67
+    "visibility": 5982,
+    "dew_point": 71.83
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1017,
       "moon_phase": 0.87,
       "dew_point": 64.04,
-      "visibility": 8872
+      "visibility": 8995
     },
     {
       "date": "Saturday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1016,
       "moon_phase": 0.9,
       "dew_point": 69.21,
-      "visibility": 5666
+      "visibility": 5385
     },
     {
       "date": "Sunday",
@@ -108,15 +108,7 @@ const data = {
       "visibility": "Unavailable"
     }
   ],
-  "weatherAlerts": [
-    {
-      "event": "Tornado Watch",
-      "start": "8:33:00 PM",
-      "end": "4:00:00 AM",
-      "description": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 707 IN\nEFFECT UNTIL 10 PM CST THIS EVENING FOR THE FOLLOWING AREAS\n\nIN LOUISIANA THIS WATCH INCLUDES 4 PARISHES\n\nIN CENTRAL LOUISIANA\n\nRAPIDES\n\nIN SOUTHWEST LOUISIANA\n\nALLEN                 BEAUREGARD\n\nIN WEST CENTRAL LOUISIANA\n\nVERNON\n\nIN TEXAS THIS WATCH INCLUDES 4 COUNTIES\n\nIN SOUTHEAST TEXAS\n\nHARDIN                JASPER                NEWTON\nTYLER\n\nTHIS INCLUDES THE CITIES OF ALEXANDRIA, BLEAKWOOD, BUNA,\nBUNDICK LAKE, BURKEVILLE, CALL, DE RIDDER, FARRSVILLE, FIELDS,\nFORT POLK, FRED, GIST, HILLISTER, HOLLY SPRINGS, IVANHOE,\nJAMESTOWN, JASPER, KINDER, KIRBYVILLE, LEESVILLE, LUMBERTON,\nMAGNOLIA SPRINGS, MT. UNION, NEWTON, OAKDALE, ORETTA, PICKERING,\nPINEVILLE, SILSBEE, SLAGLE, SPURGER, TOWN BLUFF, WARREN,\nWIERGATE, AND WOODVILLE.",
-      "sender": "NWS Lake Charles LA"
-    }
-  ],
+  "weatherAlerts": [],
   "barometricPressureHistory": [
     1013,
     1013,
@@ -126,8 +118,9 @@ const data = {
     1014
   ],
   "fishingReport": {
-    "date": "Unavailable",
-    "report": "Fishing report unavailable. Check TPWD for the latest report.",
-    "status": "unavailable"
+    "date": "Reports on hold",
+    "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
+    "status": "on-hold",
+    "checkedAt": "2026-12-04T04:06:57.554Z"
   }
 };
