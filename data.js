@@ -6,46 +6,46 @@ const data = {
       "level": 167.5,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-04T10:45:00+00:00",
+      "observedAt": "2026-12-04T12:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-04T11:06:36.986Z",
+    "checkedAt": "2026-12-04T12:09:50.977Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-04T11:06:37.000Z",
+  "weatherObservedAt": "2026-12-04T12:09:51.000Z",
   "currentWeather": {
-    "temp": 70.14,
-    "feels_like": 71.42,
-    "description": "overcast clouds",
-    "wind_speed": 6.64,
-    "wind_deg": 185,
-    "gust": 12.08,
+    "temp": 69.67,
+    "feels_like": 70.95,
+    "description": "broken clouds",
+    "wind_speed": 6.87,
+    "wind_deg": 191,
+    "gust": 12.46,
     "sunrise": "06:57 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "night",
-    "humidity": 97,
+    "humidity": 98,
     "uv_index": 0,
-    "pressure": 1014,
+    "pressure": 1015,
     "moon_phase": 0.87,
-    "visibility": 6397,
-    "dew_point": 69.24
+    "visibility": 10000,
+    "dew_point": 69.08
   },
   "fiveDayWeather": [
     {
       "date": "Saturday",
-      "high": 78.31,
-      "low": 67.01,
+      "high": 83.86,
+      "low": 67.21,
       "description": "light rain",
       "wind_speed": 11.97,
-      "wind_deg": 157,
-      "gust": 25.7,
-      "humidity": 79,
+      "wind_deg": 165,
+      "gust": 25.55,
+      "humidity": 76,
       "uv_index": 1.93,
       "pressure": 1016,
       "moon_phase": 0.9,
-      "dew_point": 69.21,
-      "visibility": 7230
+      "dew_point": 69.33,
+      "visibility": 7618
     },
     {
       "date": "Sunday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1010,
       "moon_phase": 0.93,
       "dew_point": 57.85,
-      "visibility": 6427
+      "visibility": 6594
     },
     {
       "date": "Monday",
@@ -110,17 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1014,
-    1014,
+    1015,
     1015,
     1016,
     1017,
-    1018
+    1017,
+    1017
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-04T11:06:39.497Z"
+    "checkedAt": "2026-12-04T12:09:52.817Z"
   }
 };
