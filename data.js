@@ -3,39 +3,39 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.51,
+      "level": 167.5,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-05T02:00:00+00:00",
+      "observedAt": "2026-12-05T03:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-05T02:09:05.447Z",
+    "checkedAt": "2026-12-05T03:07:38.289Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-05T02:09:05.000Z",
+  "weatherObservedAt": "2026-12-05T03:07:38.000Z",
   "currentWeather": {
-    "temp": 70.29,
-    "feels_like": 71.53,
+    "temp": 69.42,
+    "feels_like": 70.63,
     "description": "clear sky",
-    "wind_speed": 6.93,
-    "wind_deg": 179,
-    "gust": 11.95,
+    "wind_speed": 7.36,
+    "wind_deg": 169,
+    "gust": 12.93,
     "sunrise": "06:57 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "night",
-    "humidity": 96,
+    "humidity": 97,
     "uv_index": 0,
     "pressure": 1017,
     "moon_phase": 0.87,
     "visibility": 10000,
-    "dew_point": 69.1
+    "dew_point": 68.54
   },
   "fiveDayWeather": [
     {
       "date": "Saturday",
       "high": 82.65,
-      "low": 71.1,
+      "low": 70.45,
       "description": "light rain",
       "wind_speed": 12.53,
       "wind_deg": 160,
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1016,
       "moon_phase": 0.9,
       "dew_point": 69.91,
-      "visibility": 6135
+      "visibility": 5973
     },
     {
       "date": "Sunday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1010,
       "moon_phase": 0.93,
       "dew_point": 63.39,
-      "visibility": 7356
+      "visibility": 7517
     },
     {
       "date": "Monday",
@@ -108,19 +108,27 @@ const data = {
       "visibility": "Unavailable"
     }
   ],
-  "weatherAlerts": [],
+  "weatherAlerts": [
+    {
+      "event": "Dense Fog Advisory",
+      "start": "2:31:00 AM",
+      "end": "3:00:00 PM",
+      "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of central, southwest, and west central Louisiana\nand southeast Texas.\n\n* WHEN...Until 9 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
+      "sender": "NWS Lake Charles LA"
+    }
+  ],
   "barometricPressureHistory": [
     1017,
     1017,
     1017,
     1018,
-    1018,
+    1017,
     1017
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-05T02:09:07.261Z"
+    "checkedAt": "2026-12-05T03:07:39.898Z"
   }
 };
