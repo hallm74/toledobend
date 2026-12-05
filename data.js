@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.49,
+      "level": 167.47,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-05T16:00:00+00:00",
+      "observedAt": "2026-12-05T16:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-05T16:06:36.348Z",
+    "checkedAt": "2026-12-05T17:05:00.136Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-05T16:06:36.000Z",
+  "weatherObservedAt": "2026-12-05T17:05:00.000Z",
   "currentWeather": {
-    "temp": 73.54,
-    "feels_like": 75.11,
+    "temp": 75.18,
+    "feels_like": 76.68,
     "description": "overcast clouds",
-    "wind_speed": 8.48,
-    "wind_deg": 159,
-    "gust": 17.9,
+    "wind_speed": 9.71,
+    "wind_deg": 165,
+    "gust": 20.54,
     "sunrise": "06:58 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "day",
-    "humidity": 96,
-    "uv_index": 0.9,
+    "humidity": 91,
+    "uv_index": 1.27,
     "pressure": 1018,
     "moon_phase": 0.9,
-    "visibility": 1191,
-    "dew_point": 72.34
+    "visibility": 10000,
+    "dew_point": 72.37
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1010,
       "moon_phase": 0.93,
       "dew_point": 63.73,
-      "visibility": 7783
+      "visibility": 8048
     },
     {
       "date": "Monday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1023,
       "moon_phase": 0.96,
       "dew_point": 44.01,
-      "visibility": 9899
+      "visibility": 10000
     },
     {
       "date": "Tuesday",
@@ -114,13 +114,13 @@ const data = {
     1018,
     1017,
     1016,
-    1015,
+    1014,
     1013
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-05T16:06:38.155Z"
+    "checkedAt": "2026-12-05T17:05:02.020Z"
   }
 };
