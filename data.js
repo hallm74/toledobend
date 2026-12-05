@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.51,
+      "level": 167.49,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-05T13:45:00+00:00",
+      "observedAt": "2026-12-05T14:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-05T14:04:47.735Z",
+    "checkedAt": "2026-12-05T15:06:14.282Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-05T14:06:19.000Z",
+  "weatherObservedAt": "2026-12-05T15:06:14.000Z",
   "currentWeather": {
-    "temp": 72.27,
-    "feels_like": 73.8,
+    "temp": 72.66,
+    "feels_like": 74.23,
     "description": "overcast clouds",
-    "wind_speed": 7.83,
-    "wind_deg": 155,
-    "gust": 14.05,
+    "wind_speed": 8.37,
+    "wind_deg": 158,
+    "gust": 16.4,
     "sunrise": "06:58 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "day",
     "humidity": 98,
-    "uv_index": 0.18,
+    "uv_index": 0.46,
     "pressure": 1018,
     "moon_phase": 0.9,
-    "visibility": 443,
-    "dew_point": 71.67
+    "visibility": 697,
+    "dew_point": 72.07
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1010,
       "moon_phase": 0.93,
       "dew_point": 63.73,
-      "visibility": 7531
+      "visibility": 7682
     },
     {
       "date": "Monday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1023,
       "moon_phase": 0.96,
       "dew_point": 44.01,
-      "visibility": 9364
+      "visibility": 9612
     },
     {
       "date": "Tuesday",
@@ -108,27 +108,19 @@ const data = {
       "visibility": "Unavailable"
     }
   ],
-  "weatherAlerts": [
-    {
-      "event": "Dense Fog Advisory",
-      "start": "10:32:00 AM",
-      "end": "3:00:00 PM",
-      "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of central, south central, southwest, and west\ncentral Louisiana and southeast Texas.\n\n* WHEN...Until 9 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
-      "sender": "NWS Lake Charles LA"
-    }
-  ],
+  "weatherAlerts": [],
   "barometricPressureHistory": [
     1018,
     1018,
     1018,
     1017,
     1016,
-    1015
+    1014
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-05T14:06:20.765Z"
+    "checkedAt": "2026-12-05T15:06:16.200Z"
   }
 };
