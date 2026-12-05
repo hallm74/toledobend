@@ -3,24 +3,24 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.49,
+      "level": 167.47,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-05T10:00:00+00:00",
+      "observedAt": "2026-12-05T10:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-05T10:06:24.614Z",
+    "checkedAt": "2026-12-05T11:05:12.359Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-05T10:06:25.000Z",
+  "weatherObservedAt": "2026-12-05T11:05:12.000Z",
   "currentWeather": {
-    "temp": 70.9,
-    "feels_like": 72.3,
+    "temp": 70.5,
+    "feels_like": 71.85,
     "description": "overcast clouds",
-    "wind_speed": 6.62,
-    "wind_deg": 157,
-    "gust": 11.9,
+    "wind_speed": 6.46,
+    "wind_deg": 154,
+    "gust": 11.63,
     "sunrise": "06:58 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "night",
@@ -28,8 +28,8 @@ const data = {
     "uv_index": 0,
     "pressure": 1017,
     "moon_phase": 0.9,
-    "visibility": 417,
-    "dew_point": 70.3
+    "visibility": 446,
+    "dew_point": 69.91
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1010,
       "moon_phase": 0.93,
       "dew_point": 58.08,
-      "visibility": 6386
+      "visibility": 6659
     },
     {
       "date": "Monday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1023,
       "moon_phase": 0.96,
       "dew_point": 43.48,
-      "visibility": 8707
+      "visibility": 8833
     },
     {
       "date": "Tuesday",
@@ -111,9 +111,9 @@ const data = {
   "weatherAlerts": [
     {
       "event": "Dense Fog Advisory",
-      "start": "2:31:00 AM",
+      "start": "10:32:00 AM",
       "end": "3:00:00 PM",
-      "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of central, southwest, and west central Louisiana\nand southeast Texas.\n\n* WHEN...Until 9 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
+      "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of central, south central, southwest, and west\ncentral Louisiana and southeast Texas.\n\n* WHEN...Until 9 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
       "sender": "NWS Lake Charles LA"
     }
   ],
@@ -129,6 +129,6 @@ const data = {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-05T10:06:26.495Z"
+    "checkedAt": "2026-12-05T11:05:14.199Z"
   }
 };
