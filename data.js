@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.45,
+      "level": 167.46,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-06T07:00:00+00:00",
+      "observedAt": "2026-12-06T08:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-06T07:06:36.769Z",
+    "checkedAt": "2026-12-06T08:08:20.696Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-06T07:06:37.000Z",
+  "weatherObservedAt": "2026-12-06T08:08:21.000Z",
   "currentWeather": {
-    "temp": 74.05,
-    "feels_like": 75.7,
-    "description": "overcast clouds",
-    "wind_speed": 9.66,
-    "wind_deg": 178,
-    "gust": 20.85,
+    "temp": 74.12,
+    "feels_like": 75.74,
+    "description": "broken clouds",
+    "wind_speed": 12.26,
+    "wind_deg": 183,
+    "gust": 23.76,
     "sunrise": "06:59 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "night",
-    "humidity": 97,
+    "humidity": 96,
     "uv_index": 0,
-    "pressure": 1010,
+    "pressure": 1009,
     "moon_phase": 0.93,
-    "visibility": 2712,
-    "dew_point": 73.15
+    "visibility": 3289,
+    "dew_point": 72.91
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1026,
       "moon_phase": 0.96,
       "dew_point": 38.05,
-      "visibility": 8249
+      "visibility": 8552
     },
     {
       "date": "Tuesday",
@@ -110,17 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1010,
-    1010,
-    1010,
+    1009,
+    1009,
     1009,
     1008,
-    1008
+    1008,
+    1009
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-06T07:06:39.410Z"
+    "checkedAt": "2026-12-06T08:08:23.499Z"
   }
 };
