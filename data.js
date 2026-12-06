@@ -3,39 +3,39 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.43,
+      "level": 167.45,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-06T00:00:00+00:00",
+      "observedAt": "2026-12-06T00:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-06T00:19:17.720Z",
+    "checkedAt": "2026-12-06T01:06:37.084Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-06T00:19:18.000Z",
+  "weatherObservedAt": "2026-12-06T01:06:37.000Z",
   "currentWeather": {
-    "temp": 75.06,
-    "feels_like": 76.59,
-    "description": "heavy intensity rain",
-    "wind_speed": 11.16,
-    "wind_deg": 167,
-    "gust": 21.45,
+    "temp": 74.14,
+    "feels_like": 75.67,
+    "description": "light rain",
+    "wind_speed": 11.1,
+    "wind_deg": 169,
+    "gust": 20.96,
     "sunrise": "06:58 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "night",
-    "humidity": 92,
+    "humidity": 94,
     "uv_index": 0,
     "pressure": 1012,
     "moon_phase": 0.9,
-    "visibility": 7900,
-    "dew_point": 72.57
+    "visibility": 10000,
+    "dew_point": 72.3
   },
   "fiveDayWeather": [
     {
       "date": "Sunday",
-      "high": 75.94,
-      "low": 57.31,
+      "high": 78.84,
+      "low": 57.33,
       "description": "heavy intensity rain",
       "wind_speed": 13.11,
       "wind_deg": 210,
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1010,
       "moon_phase": 0.93,
       "dew_point": 64.44,
-      "visibility": 8326
+      "visibility": 8190
     },
     {
       "date": "Monday",
@@ -115,12 +115,12 @@ const data = {
     1012,
     1012,
     1012,
-    1012
+    1011
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-06T00:19:19.931Z"
+    "checkedAt": "2026-12-06T01:06:39.536Z"
   }
 };
