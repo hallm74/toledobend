@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.48,
+      "level": 167.68,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-06T14:45:00+00:00",
+      "observedAt": "2026-12-06T16:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-06T15:05:52.599Z",
+    "checkedAt": "2026-12-06T16:06:24.712Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-06T15:05:53.000Z",
+  "weatherObservedAt": "2026-12-06T16:06:25.000Z",
   "currentWeather": {
-    "temp": 74.68,
-    "feels_like": 76.21,
-    "description": "overcast clouds",
-    "wind_speed": 5.3,
-    "wind_deg": 232,
-    "gust": 15.37,
+    "temp": 73.58,
+    "feels_like": 74.91,
+    "description": "heavy intensity rain",
+    "wind_speed": 8.14,
+    "wind_deg": 250,
+    "gust": 16.22,
     "sunrise": "06:59 AM",
     "sunset": "05:11 PM",
     "dayOrNight": "day",
-    "humidity": 93,
-    "uv_index": 0.58,
-    "pressure": 1009,
+    "humidity": 91,
+    "uv_index": 0.55,
+    "pressure": 1010,
     "moon_phase": 0.93,
-    "visibility": 1025,
-    "dew_point": 72.52
+    "visibility": 10000,
+    "dew_point": 70.79
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1024,
       "moon_phase": 0.96,
       "dew_point": 43,
-      "visibility": 9626
+      "visibility": 10000
     },
     {
       "date": "Tuesday",
@@ -110,17 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1009,
-    1009,
-    1009,
     1010,
     1010,
+    1010,
+    1010,
+    1009,
     1009
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-06T15:05:54.344Z"
+    "checkedAt": "2026-12-06T16:06:26.704Z"
   }
 };
