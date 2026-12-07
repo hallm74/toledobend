@@ -3,13 +3,13 @@
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.71,
+      "level": 167.83,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-07T08:00:00+00:00",
+      "observedAt": "2026-12-07T09:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-07T08:10:38.258Z",
+    "checkedAt": "2026-12-07T09:09:41.879Z",
     "refreshUnavailable": false
   }
 ]
