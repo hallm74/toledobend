@@ -3,39 +3,39 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.57,
+      "level": 167.58,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-08T03:45:00+00:00",
+      "observedAt": "2026-12-08T04:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-08T04:08:00.441Z",
+    "checkedAt": "2026-12-08T05:06:44.981Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-08T04:08:01.000Z",
+  "weatherObservedAt": "2026-12-08T05:06:45.000Z",
   "currentWeather": {
-    "temp": 43.56,
-    "feels_like": 41.05,
+    "temp": 42.19,
+    "feels_like": 39.34,
     "description": "broken clouds",
-    "wind_speed": 4.45,
-    "wind_deg": 8,
-    "gust": 8.08,
+    "wind_speed": 4.61,
+    "wind_deg": 24,
+    "gust": 8.3,
     "sunrise": "07:00 AM",
     "sunset": "05:12 PM",
     "dayOrNight": "night",
-    "humidity": 90,
+    "humidity": 92,
     "uv_index": 0,
     "pressure": 1025,
     "moon_phase": 0.96,
     "visibility": 10000,
-    "dew_point": 40.82
+    "dew_point": 40.03
   },
   "fiveDayWeather": [
     {
       "date": "Tuesday",
       "high": 57.63,
-      "low": 42.69,
+      "low": 42.44,
       "description": "light rain",
       "wind_speed": 5.39,
       "wind_deg": 46,
@@ -65,7 +65,7 @@ const data = {
     {
       "date": "Thursday",
       "high": 60.28,
-      "low": 46.83,
+      "low": 46.56,
       "description": "clear sky",
       "wind_speed": 13.18,
       "wind_deg": 313,
@@ -113,7 +113,7 @@ const data = {
     1025,
     1025,
     1025,
-    1025,
+    1024,
     1024,
     1024
   ],
@@ -121,6 +121,6 @@ const data = {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-08T04:08:02.099Z"
+    "checkedAt": "2026-12-08T05:06:47.898Z"
   }
 };
