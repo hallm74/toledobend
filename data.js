@@ -3,24 +3,24 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.56,
+      "level": 167.58,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-09T01:45:00+00:00",
+      "observedAt": "2026-12-09T03:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-09T02:03:49.342Z",
+    "checkedAt": "2026-12-09T03:09:56.223Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-09T02:09:36.000Z",
+  "weatherObservedAt": "2026-12-09T03:09:56.000Z",
   "currentWeather": {
-    "temp": 46.29,
-    "feels_like": 46.29,
+    "temp": 45.28,
+    "feels_like": 44.19,
     "description": "overcast clouds",
-    "wind_speed": 2.42,
-    "wind_deg": 52,
-    "gust": 4.18,
+    "wind_speed": 3.15,
+    "wind_deg": 21,
+    "gust": 5.66,
     "sunrise": "07:00 AM",
     "sunset": "05:12 PM",
     "dayOrNight": "night",
@@ -29,23 +29,23 @@ const data = {
     "pressure": 1023,
     "moon_phase": 0,
     "visibility": 10000,
-    "dew_point": 40.78
+    "dew_point": 39.81
   },
   "fiveDayWeather": [
     {
       "date": "Wednesday",
       "high": 55.13,
-      "low": 48,
+      "low": 47.57,
       "description": "moderate rain",
-      "wind_speed": 7.2,
-      "wind_deg": 277,
-      "gust": 12.41,
-      "humidity": 86,
+      "wind_speed": 7.67,
+      "wind_deg": 261,
+      "gust": 13.24,
+      "humidity": 91,
       "uv_index": 1.18,
-      "pressure": 1023,
+      "pressure": 1022,
       "moon_phase": 0.02,
-      "dew_point": 47.61,
-      "visibility": 9723
+      "dew_point": 47.86,
+      "visibility": 9482
     },
     {
       "date": "Thursday",
@@ -121,6 +121,6 @@ const data = {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-09T02:09:37.684Z"
+    "checkedAt": "2026-12-09T03:09:59.035Z"
   }
 };
