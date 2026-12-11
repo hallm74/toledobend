@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.52,
+      "level": 167.53,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-11T11:00:00+00:00",
+      "observedAt": "2026-12-11T11:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-11T11:07:40.245Z",
+    "checkedAt": "2026-12-11T11:56:15.770Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-11T11:07:40.000Z",
+  "weatherObservedAt": "2026-12-11T12:11:24.000Z",
   "currentWeather": {
-    "temp": 34.68,
-    "feels_like": 34.68,
+    "temp": 33.42,
+    "feels_like": 33.42,
     "description": "clear sky",
-    "wind_speed": 0.2,
-    "wind_deg": 291,
-    "gust": 1.07,
+    "wind_speed": 0.74,
+    "wind_deg": 130,
+    "gust": 2.1,
     "sunrise": "07:02 AM",
     "sunset": "05:12 PM",
     "dayOrNight": "night",
-    "humidity": 90,
+    "humidity": 91,
     "uv_index": 0,
     "pressure": 1024,
     "moon_phase": 0.08,
     "visibility": 10000,
-    "dew_point": 32.05
+    "dew_point": 31.19
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1014,
       "moon_phase": 0.11,
       "dew_point": 59.23,
-      "visibility": 10000
+      "visibility": 9989
     },
     {
       "date": "Sunday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1011,
       "moon_phase": 0.14,
       "dew_point": 62.73,
-      "visibility": 6436
+      "visibility": 6057
     },
     {
       "date": "Monday",
@@ -114,13 +114,13 @@ const data = {
     1024,
     1024,
     1024,
-    1024,
-    1025
+    1025,
+    1024
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-11T11:07:42.517Z"
+    "checkedAt": "2026-12-11T12:11:26.072Z"
   }
 };
