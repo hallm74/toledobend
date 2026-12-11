@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.52,
+      "level": 167.5,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-11T15:00:00+00:00",
+      "observedAt": "2026-12-11T16:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-11T15:07:31.826Z",
+    "checkedAt": "2026-12-11T16:08:36.054Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-11T15:07:32.000Z",
+  "weatherObservedAt": "2026-12-11T16:08:36.000Z",
   "currentWeather": {
-    "temp": 43.32,
-    "feels_like": 41.31,
+    "temp": 54.16,
+    "feels_like": 51.67,
     "description": "clear sky",
-    "wind_speed": 3.83,
-    "wind_deg": 147,
-    "gust": 9.66,
+    "wind_speed": 4.81,
+    "wind_deg": 137,
+    "gust": 12.66,
     "sunrise": "07:02 AM",
     "sunset": "05:12 PM",
     "dayOrNight": "day",
-    "humidity": 84,
-    "uv_index": 0.83,
-    "pressure": 1025,
+    "humidity": 51,
+    "uv_index": 1.81,
+    "pressure": 1024,
     "moon_phase": 0.08,
     "visibility": 10000,
-    "dew_point": 38.82
+    "dew_point": 36.45
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1014,
       "moon_phase": 0.11,
       "dew_point": 61.65,
-      "visibility": 10000
+      "visibility": 9910
     },
     {
       "date": "Sunday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1012,
       "moon_phase": 0.14,
       "dew_point": 61.11,
-      "visibility": 4092
+      "visibility": 3849
     },
     {
       "date": "Monday",
@@ -110,17 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1025,
-    1025,
-    1025,
+    1024,
+    1024,
     1024,
     1023,
-    1021
+    1022,
+    1020
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-11T15:07:34.056Z"
+    "checkedAt": "2026-12-11T16:08:37.736Z"
   }
 };
