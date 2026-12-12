@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.41,
+      "level": 167.4,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-12T15:00:00+00:00",
+      "observedAt": "2026-12-12T16:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-12T15:06:42.852Z",
+    "checkedAt": "2026-12-12T16:07:35.936Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-12T15:06:43.000Z",
+  "weatherObservedAt": "2026-12-12T16:07:36.000Z",
   "currentWeather": {
-    "temp": 56.64,
-    "feels_like": 55.96,
-    "description": "few clouds",
-    "wind_speed": 9.62,
-    "wind_deg": 149,
-    "gust": 19.53,
+    "temp": 61.25,
+    "feels_like": 60.78,
+    "description": "scattered clouds",
+    "wind_speed": 12.39,
+    "wind_deg": 152,
+    "gust": 26.96,
     "sunrise": "07:03 AM",
     "sunset": "05:12 PM",
     "dayOrNight": "day",
-    "humidity": 84,
-    "uv_index": 0.32,
+    "humidity": 79,
+    "uv_index": 0.18,
     "pressure": 1015,
     "moon_phase": 0.11,
-    "visibility": 10000,
-    "dew_point": 51.87
+    "visibility": 9220,
+    "dew_point": 54.7
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1012,
       "moon_phase": 0.14,
       "dew_point": 61.74,
-      "visibility": 4934
+      "visibility": 4905
     },
     {
       "date": "Monday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1011,
       "moon_phase": 0.17,
       "dew_point": 38.82,
-      "visibility": 8168
+      "visibility": 8196
     },
     {
       "date": "Tuesday",
