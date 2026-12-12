@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.4,
+      "level": 167.41,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-12T12:00:00+00:00",
+      "observedAt": "2026-12-12T12:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-12T12:10:20.220Z",
+    "checkedAt": "2026-12-12T13:07:06.451Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-12T12:10:20.000Z",
+  "weatherObservedAt": "2026-12-12T13:07:06.000Z",
   "currentWeather": {
-    "temp": 49.87,
-    "feels_like": 45.88,
+    "temp": 52.7,
+    "feels_like": 51.71,
     "description": "overcast clouds",
-    "wind_speed": 10,
-    "wind_deg": 148,
-    "gust": 19.3,
+    "wind_speed": 10.85,
+    "wind_deg": 147,
+    "gust": 21.05,
     "sunrise": "07:03 AM",
     "sunset": "05:12 PM",
-    "dayOrNight": "night",
-    "humidity": 88,
+    "dayOrNight": "day",
+    "humidity": 86,
     "uv_index": 0,
     "pressure": 1016,
     "moon_phase": 0.11,
     "visibility": 10000,
-    "dew_point": 46.47
+    "dew_point": 48.63
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1012,
       "moon_phase": 0.14,
       "dew_point": 61.45,
-      "visibility": 7146
+      "visibility": 6758
     },
     {
       "date": "Monday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1011,
       "moon_phase": 0.17,
       "dew_point": 38.97,
-      "visibility": 6292
+      "visibility": 6675
     },
     {
       "date": "Tuesday",
@@ -115,12 +115,12 @@ const data = {
     1016,
     1015,
     1015,
-    1015
+    1014
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-12T12:10:22.467Z"
+    "checkedAt": "2026-12-12T13:07:09.194Z"
   }
 };
