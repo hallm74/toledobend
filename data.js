@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.48,
+      "level": 167.5,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-11T22:45:00+00:00",
+      "observedAt": "2026-12-12T00:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-11T23:00:14.331Z",
+    "checkedAt": "2026-12-12T00:20:33.173Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-11T23:07:32.000Z",
+  "weatherObservedAt": "2026-12-12T00:20:33.000Z",
   "currentWeather": {
-    "temp": 59.97,
-    "feels_like": 57.6,
+    "temp": 52.41,
+    "feels_like": 49.95,
     "description": "clear sky",
-    "wind_speed": 6.96,
-    "wind_deg": 158,
-    "gust": 13.04,
+    "wind_speed": 8.19,
+    "wind_deg": 166,
+    "gust": 15.05,
     "sunrise": "07:02 AM",
     "sunset": "05:12 PM",
-    "dayOrNight": "day",
-    "humidity": 41,
+    "dayOrNight": "night",
+    "humidity": 55,
     "uv_index": 0,
-    "pressure": 1020,
+    "pressure": 1019,
     "moon_phase": 0.08,
     "visibility": 10000,
-    "dew_point": 36.23
+    "dew_point": 36.73
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1015,
       "moon_phase": 0.11,
       "dew_point": 62.26,
-      "visibility": 8908
+      "visibility": 8824
     },
     {
       "date": "Sunday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1011,
       "moon_phase": 0.14,
       "dew_point": 62.28,
-      "visibility": 5663
+      "visibility": 5605
     },
     {
       "date": "Monday",
@@ -110,9 +110,9 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1020,
-    1020,
-    1020,
+    1019,
+    1019,
+    1019,
     1020,
     1020,
     1020
@@ -121,6 +121,6 @@ const data = {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-11T23:07:34.100Z"
+    "checkedAt": "2026-12-12T00:20:34.620Z"
   }
 };
