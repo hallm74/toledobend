@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.4,
+      "level": 167.42,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-12T16:00:00+00:00",
+      "observedAt": "2026-12-12T16:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-12T16:07:35.936Z",
+    "checkedAt": "2026-12-12T17:05:40.782Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-12T16:07:36.000Z",
+  "weatherObservedAt": "2026-12-12T17:05:41.000Z",
   "currentWeather": {
-    "temp": 61.25,
-    "feels_like": 60.78,
-    "description": "scattered clouds",
-    "wind_speed": 12.39,
-    "wind_deg": 152,
-    "gust": 26.96,
+    "temp": 65.14,
+    "feels_like": 64.98,
+    "description": "broken clouds",
+    "wind_speed": 13.62,
+    "wind_deg": 158,
+    "gust": 29.59,
     "sunrise": "07:03 AM",
     "sunset": "05:12 PM",
     "dayOrNight": "day",
-    "humidity": 79,
-    "uv_index": 0.18,
+    "humidity": 77,
+    "uv_index": 0.54,
     "pressure": 1015,
     "moon_phase": 0.11,
-    "visibility": 9220,
-    "dew_point": 54.7
+    "visibility": 10000,
+    "dew_point": 57.76
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1012,
       "moon_phase": 0.14,
       "dew_point": 61.74,
-      "visibility": 4905
+      "visibility": 4938
     },
     {
       "date": "Monday",
@@ -112,14 +112,15 @@ const data = {
   "barometricPressureHistory": [
     1015,
     1015,
-    1015,
     1014,
     1013,
-    1012
+    1013,
+    1011
   ],
   "fishingReport": {
-    "date": "Unavailable",
-    "report": "Fishing report unavailable. Check TPWD for the latest report.",
-    "status": "unavailable"
+    "date": "Reports on hold",
+    "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
+    "status": "on-hold",
+    "checkedAt": "2026-12-12T17:05:42.554Z"
   }
 };
