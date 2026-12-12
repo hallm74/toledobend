@@ -3,39 +3,39 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.47,
+      "level": 167.45,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-12T02:00:00+00:00",
+      "observedAt": "2026-12-12T03:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-12T02:10:22.856Z",
+    "checkedAt": "2026-12-12T03:09:30.962Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-12T02:10:23.000Z",
+  "weatherObservedAt": "2026-12-12T03:09:31.000Z",
   "currentWeather": {
-    "temp": 48.27,
-    "feels_like": 44.46,
-    "description": "broken clouds",
-    "wind_speed": 8.48,
-    "wind_deg": 173,
-    "gust": 16.2,
+    "temp": 49.87,
+    "feels_like": 46.18,
+    "description": "overcast clouds",
+    "wind_speed": 9.15,
+    "wind_deg": 165,
+    "gust": 17.9,
     "sunrise": "07:02 AM",
     "sunset": "05:12 PM",
     "dayOrNight": "night",
-    "humidity": 64,
+    "humidity": 63,
     "uv_index": 0,
-    "pressure": 1020,
+    "pressure": 1019,
     "moon_phase": 0.08,
     "visibility": 10000,
-    "dew_point": 36.68
+    "dew_point": 37.8
   },
   "fiveDayWeather": [
     {
       "date": "Saturday",
       "high": 67.33,
-      "low": 45.14,
+      "low": 45.59,
       "description": "moderate rain",
       "wind_speed": 15.77,
       "wind_deg": 170,
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1012,
       "moon_phase": 0.14,
       "dew_point": 61.84,
-      "visibility": 5827
+      "visibility": 5684
     },
     {
       "date": "Monday",
@@ -110,17 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1020,
-    1020,
-    1020,
     1019,
     1019,
-    1019
+    1019,
+    1019,
+    1019,
+    1018
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-12T02:10:25.830Z"
+    "checkedAt": "2026-12-12T03:09:32.713Z"
   }
 };
