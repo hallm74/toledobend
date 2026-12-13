@@ -3,50 +3,35 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.48,
+      "level": 167.52,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-13T05:00:00+00:00",
+      "observedAt": "2026-12-13T06:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-13T05:07:28.372Z",
+    "checkedAt": "2026-12-13T06:12:29.953Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-13T05:07:28.000Z",
+  "weatherObservedAt": "2026-12-13T06:12:30.000Z",
   "currentWeather": {
-    "temp": 61.11,
-    "feels_like": 61.34,
+    "temp": 60.58,
+    "feels_like": 60.8,
     "description": "overcast clouds",
-    "wind_speed": 9.33,
+    "wind_speed": 8.68,
     "wind_deg": 152,
-    "gust": 17.76,
-    "sunrise": "07:03 AM",
-    "sunset": "05:12 PM",
+    "gust": 16.28,
+    "sunrise": "07:04 AM",
+    "sunset": "05:13 PM",
     "dayOrNight": "night",
-    "humidity": 94,
+    "humidity": 95,
     "uv_index": 0,
-    "pressure": 1014,
-    "moon_phase": 0.11,
-    "visibility": 1462,
-    "dew_point": 59.36
+    "pressure": 1013,
+    "moon_phase": 0.14,
+    "visibility": 1614,
+    "dew_point": 59.14
   },
   "fiveDayWeather": [
-    {
-      "date": "Sunday",
-      "high": 67.57,
-      "low": 59.54,
-      "description": "heavy intensity rain",
-      "wind_speed": 8.68,
-      "wind_deg": 152,
-      "gust": 16.28,
-      "humidity": 93,
-      "uv_index": 1.39,
-      "pressure": 1011,
-      "moon_phase": 0.14,
-      "dew_point": 63.91,
-      "visibility": 6568
-    },
     {
       "date": "Monday",
       "high": 59.58,
@@ -60,7 +45,7 @@ const data = {
       "pressure": 1013,
       "moon_phase": 0.17,
       "dew_point": 37.42,
-      "visibility": 9145
+      "visibility": 6748
     },
     {
       "date": "Tuesday",
@@ -75,7 +60,7 @@ const data = {
       "pressure": 1023,
       "moon_phase": 0.2,
       "dew_point": 23.95,
-      "visibility": "Unavailable"
+      "visibility": 9320
     },
     {
       "date": "Wednesday",
@@ -106,21 +91,35 @@ const data = {
       "moon_phase": 0.27,
       "dew_point": 24.28,
       "visibility": "Unavailable"
+    },
+    {
+      "date": "Friday",
+      "high": 52.21,
+      "low": 35.74,
+      "description": "light rain",
+      "wind_speed": 9.31,
+      "wind_deg": 93,
+      "gust": 24.23,
+      "humidity": 44,
+      "uv_index": 4,
+      "pressure": 1025,
+      "moon_phase": 0.3,
+      "dew_point": 27.73,
+      "visibility": "Unavailable"
     }
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1014,
-    1014,
-    1014,
     1013,
     1013,
+    1013,
+    1013,
+    1012,
     1012
   ],
   "fishingReport": {
-    "date": "Reports on hold",
-    "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
-    "status": "on-hold",
-    "checkedAt": "2026-12-13T05:07:30.245Z"
+    "date": "Unavailable",
+    "report": "Fishing report unavailable. Check TPWD for the latest report.",
+    "status": "unavailable"
   }
 };
