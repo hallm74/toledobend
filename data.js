@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.59,
+      "level": 167.57,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-13T19:00:00+00:00",
+      "observedAt": "2026-12-13T20:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-13T19:05:35.383Z",
+    "checkedAt": "2026-12-13T20:07:07.534Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-13T19:05:35.000Z",
+  "weatherObservedAt": "2026-12-13T20:07:08.000Z",
   "currentWeather": {
-    "temp": 65.28,
-    "feels_like": 65.79,
-    "description": "light rain",
-    "wind_speed": 6.58,
-    "wind_deg": 162,
-    "gust": 14.61,
+    "temp": 64.56,
+    "feels_like": 65.08,
+    "description": "moderate rain",
+    "wind_speed": 4.38,
+    "wind_deg": 146,
+    "gust": 8.52,
     "sunrise": "07:04 AM",
     "sunset": "05:13 PM",
     "dayOrNight": "day",
-    "humidity": 91,
-    "uv_index": 1.51,
-    "pressure": 1010,
+    "humidity": 93,
+    "uv_index": 0.87,
+    "pressure": 1008,
     "moon_phase": 0.14,
-    "visibility": 5328,
-    "dew_point": 62.58
+    "visibility": 2935,
+    "dew_point": 62.49
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1012,
       "moon_phase": 0.17,
       "dew_point": 37.36,
-      "visibility": 6975
+      "visibility": 7170
     },
     {
       "date": "Tuesday",
@@ -64,12 +64,12 @@ const data = {
     },
     {
       "date": "Wednesday",
-      "high": 56.7,
+      "high": 56.84,
       "low": 36.93,
       "description": "clear sky",
       "wind_speed": 10.54,
       "wind_deg": 172,
-      "gust": 23.15,
+      "gust": 23.4,
       "humidity": 38,
       "uv_index": 3.04,
       "pressure": 1022,
@@ -108,19 +108,27 @@ const data = {
       "visibility": "Unavailable"
     }
   ],
-  "weatherAlerts": [],
+  "weatherAlerts": [
+    {
+      "event": "Special Weather Statement",
+      "start": "7:45:00 PM",
+      "end": "8:15:00 PM",
+      "description": "At 145 PM CST, Doppler radar was tracking a strong thunderstorm 5\nmiles north of Harrisburg, or 13 miles northwest of Burkeville,\nmoving northeast at 40 mph.\n\nHAZARD...Wind gusts up to 40 mph and penny size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Gusty winds could knock down tree limbs and blow around\nunsecured objects. Minor damage to outdoor objects is\npossible.\n\nLocations impacted include...\nBurkeville, Toledo Bend Dam, Mayflower, Farrsville, Burr Ferry,\nJamestown, Harrisburg and Wiergate.",
+      "sender": "NWS Lake Charles LA"
+    }
+  ],
   "barometricPressureHistory": [
-    1010,
-    1010,
-    1009,
     1008,
     1008,
-    1007
+    1007,
+    1007,
+    1007,
+    1008
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-13T19:05:37.026Z"
+    "checkedAt": "2026-12-13T20:07:09.459Z"
   }
 };
