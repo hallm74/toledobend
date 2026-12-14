@@ -3,38 +3,38 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.85,
+      "level": 167.8,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-14T04:00:00+00:00",
+      "observedAt": "2026-12-14T05:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-14T04:10:04.223Z",
+    "checkedAt": "2026-12-14T05:09:27.373Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-14T04:10:04.000Z",
+  "weatherObservedAt": "2026-12-14T05:09:27.000Z",
   "currentWeather": {
-    "temp": 61.68,
-    "feels_like": 62.11,
-    "description": "moderate rain",
-    "wind_speed": 5.14,
-    "wind_deg": 85,
-    "gust": 11.01,
+    "temp": 61.03,
+    "feels_like": 61.39,
+    "description": "heavy intensity rain",
+    "wind_speed": 7.56,
+    "wind_deg": 302,
+    "gust": 19.8,
     "sunrise": "07:04 AM",
     "sunset": "05:13 PM",
     "dayOrNight": "night",
     "humidity": 97,
     "uv_index": 0,
-    "pressure": 1005,
+    "pressure": 1006,
     "moon_phase": 0.14,
-    "visibility": 3658,
-    "dew_point": 60.82
+    "visibility": 767,
+    "dew_point": 60.17
   },
   "fiveDayWeather": [
     {
       "date": "Monday",
-      "high": 61.18,
+      "high": 60.94,
       "low": 44.53,
       "description": "broken clouds",
       "wind_speed": 15.97,
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1012,
       "moon_phase": 0.17,
       "dew_point": 36.99,
-      "visibility": 9018
+      "visibility": 9282
     },
     {
       "date": "Tuesday",
@@ -110,17 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
+    1006,
+    1006,
+    1006,
     1005,
     1005,
-    1005,
-    1004,
-    1004,
     1005
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-14T04:10:05.888Z"
+    "checkedAt": "2026-12-14T05:09:28.984Z"
   }
 };
