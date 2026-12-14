@@ -3,40 +3,40 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.64,
+      "level": 167.85,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-14T03:00:00+00:00",
+      "observedAt": "2026-12-14T04:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-14T03:11:19.127Z",
+    "checkedAt": "2026-12-14T04:10:04.223Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-14T03:11:19.000Z",
+  "weatherObservedAt": "2026-12-14T04:10:04.000Z",
   "currentWeather": {
-    "temp": 61.7,
-    "feels_like": 62.08,
-    "description": "heavy intensity rain",
-    "wind_speed": 4.61,
-    "wind_deg": 103,
-    "gust": 8.86,
+    "temp": 61.68,
+    "feels_like": 62.11,
+    "description": "moderate rain",
+    "wind_speed": 5.14,
+    "wind_deg": 85,
+    "gust": 11.01,
     "sunrise": "07:04 AM",
     "sunset": "05:13 PM",
     "dayOrNight": "night",
-    "humidity": 96,
+    "humidity": 97,
     "uv_index": 0,
     "pressure": 1005,
     "moon_phase": 0.14,
-    "visibility": 3575,
-    "dew_point": 60.55
+    "visibility": 3658,
+    "dew_point": 60.82
   },
   "fiveDayWeather": [
     {
       "date": "Monday",
-      "high": 60.71,
+      "high": 61.18,
       "low": 44.53,
-      "description": "heavy intensity rain",
+      "description": "broken clouds",
       "wind_speed": 15.97,
       "wind_deg": 287,
       "gust": 33.96,
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1012,
       "moon_phase": 0.17,
       "dew_point": 36.99,
-      "visibility": 8750
+      "visibility": 9018
     },
     {
       "date": "Tuesday",
@@ -108,27 +108,19 @@ const data = {
       "visibility": "Unavailable"
     }
   ],
-  "weatherAlerts": [
-    {
-      "event": "Special Weather Statement",
-      "start": "2:57:00 AM",
-      "end": "3:30:00 AM",
-      "description": "At 857 PM CST, Doppler radar was tracking a strong thunderstorm 6\nmiles southwest of Browndell, or 8 miles east of Ebenezer, moving\neast at 40 mph.\n\nHAZARD...Half inch size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Minor damage to outdoor objects is possible.\n\nLocations impacted include...\nJasper, Anacoco, Burkeville, Toledo Bend Dam, Hornbeck, Browndell,\nMayflower, Farrsville, Burr Ferry, Harrisburg, Wiergate, Evans and\nSam Rayburn Dam.",
-      "sender": "NWS Lake Charles LA"
-    }
-  ],
+  "weatherAlerts": [],
   "barometricPressureHistory": [
     1005,
     1005,
     1005,
     1004,
     1004,
-    1004
+    1005
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-14T03:11:21.266Z"
+    "checkedAt": "2026-12-14T04:10:05.888Z"
   }
 };
