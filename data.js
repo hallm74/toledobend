@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 168,
+      "level": 167.93,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-15T04:00:00+00:00",
+      "observedAt": "2026-12-15T05:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-15T04:10:45.198Z",
+    "checkedAt": "2026-12-15T05:08:45.421Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-15T04:10:45.000Z",
+  "weatherObservedAt": "2026-12-15T05:08:45.000Z",
   "currentWeather": {
-    "temp": 41.99,
-    "feels_like": 34.81,
-    "description": "few clouds",
-    "wind_speed": 13.62,
-    "wind_deg": 360,
-    "gust": 28.3,
+    "temp": 39.97,
+    "feels_like": 33.58,
+    "description": "clear sky",
+    "wind_speed": 10.04,
+    "wind_deg": 359,
+    "gust": 20.56,
     "sunrise": "07:04 AM",
     "sunset": "05:13 PM",
     "dayOrNight": "night",
-    "humidity": 80,
+    "humidity": 82,
     "uv_index": 0,
-    "pressure": 1016,
+    "pressure": 1017,
     "moon_phase": 0.17,
     "visibility": 10000,
-    "dew_point": 36.28
+    "dew_point": 34.93
   },
   "fiveDayWeather": [
     {
@@ -65,7 +65,7 @@ const data = {
     {
       "date": "Thursday",
       "high": 53.85,
-      "low": 43.72,
+      "low": 42.42,
       "description": "clear sky",
       "wind_speed": 10.98,
       "wind_deg": 316,
@@ -110,16 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1016,
-    1016,
-    1016,
+    1017,
+    1017,
     1017,
     1018,
+    1019,
     1019
   ],
   "fishingReport": {
-    "date": "Unavailable",
-    "report": "Fishing report unavailable. Check TPWD for the latest report.",
-    "status": "unavailable"
+    "date": "Reports on hold",
+    "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
+    "status": "on-hold",
+    "checkedAt": "2026-12-15T05:08:47.221Z"
   }
 };
