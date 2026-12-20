@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.7,
+      "level": 167.72,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-20T09:45:00+00:00",
+      "observedAt": "2026-12-20T10:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-20T09:58:55.663Z",
+    "checkedAt": "2026-12-20T11:02:09.760Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-20T10:05:00.000Z",
+  "weatherObservedAt": "2026-12-20T11:05:01.000Z",
   "currentWeather": {
-    "temp": 35.55,
-    "feels_like": 32.77,
+    "temp": 35.53,
+    "feels_like": 32.63,
     "description": "overcast clouds",
-    "wind_speed": 3.44,
-    "wind_deg": 175,
-    "gust": 5.93,
+    "wind_speed": 3.56,
+    "wind_deg": 148,
+    "gust": 6.31,
     "sunrise": "07:08 AM",
     "sunset": "05:15 PM",
     "dayOrNight": "night",
-    "humidity": 92,
+    "humidity": 91,
     "uv_index": 0,
     "pressure": 1020,
     "moon_phase": 0.37,
     "visibility": 10000,
-    "dew_point": 33.46
+    "dew_point": 33.17
   },
   "fiveDayWeather": [
     {
@@ -60,16 +60,16 @@ const data = {
       "pressure": 1007,
       "moon_phase": 0.45,
       "dew_point": 64.31,
-      "visibility": 9225
+      "visibility": 9098
     },
     {
       "date": "Wednesday",
       "high": 66.58,
       "low": 45.14,
       "description": "moderate rain",
-      "wind_speed": 13.51,
-      "wind_deg": 303,
-      "gust": 29.62,
+      "wind_speed": 15.59,
+      "wind_deg": 278,
+      "gust": 33.6,
       "humidity": 37,
       "uv_index": 2.38,
       "pressure": 1008,
@@ -115,12 +115,11 @@ const data = {
     1020,
     1020,
     1020,
-    1020
+    1021
   ],
   "fishingReport": {
-    "date": "Reports on hold",
-    "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
-    "status": "on-hold",
-    "checkedAt": "2026-12-20T10:05:01.314Z"
+    "date": "Unavailable",
+    "report": "Fishing report unavailable. Check TPWD for the latest report.",
+    "status": "unavailable"
   }
 };
