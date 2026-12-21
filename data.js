@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.64,
+      "level": 167.71,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-20T22:45:00+00:00",
+      "observedAt": "2026-12-21T00:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-20T23:01:53.354Z",
+    "checkedAt": "2026-12-21T00:09:37.570Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-20T23:06:38.000Z",
+  "weatherObservedAt": "2026-12-21T00:17:33.000Z",
   "currentWeather": {
-    "temp": 53.53,
-    "feels_like": 52.02,
-    "description": "scattered clouds",
-    "wind_speed": 5.17,
-    "wind_deg": 144,
-    "gust": 9.42,
+    "temp": 50.27,
+    "feels_like": 48.67,
+    "description": "overcast clouds",
+    "wind_speed": 6.98,
+    "wind_deg": 151,
+    "gust": 12.48,
     "sunrise": "07:08 AM",
     "sunset": "05:15 PM",
-    "dayOrNight": "day",
-    "humidity": 73,
+    "dayOrNight": "night",
+    "humidity": 78,
     "uv_index": 0,
-    "pressure": 1018,
+    "pressure": 1019,
     "moon_phase": 0.37,
     "visibility": 10000,
-    "dew_point": 45.1
+    "dew_point": 43.68
   },
   "fiveDayWeather": [
     {
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1008,
       "moon_phase": 0.45,
       "dew_point": 62.96,
-      "visibility": 9314
+      "visibility": 8998
     },
     {
       "date": "Wednesday",
@@ -110,17 +110,16 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1018,
-    1018,
-    1018,
+    1019,
+    1019,
+    1019,
     1019,
     1019,
     1019
   ],
   "fishingReport": {
-    "date": "Reports on hold",
-    "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
-    "status": "on-hold",
-    "checkedAt": "2026-12-20T23:06:39.962Z"
+    "date": "Unavailable",
+    "report": "Fishing report unavailable. Check TPWD for the latest report.",
+    "status": "unavailable"
   }
 };
