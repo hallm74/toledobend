@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.61,
+      "level": 167.63,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-21T06:00:00+00:00",
+      "observedAt": "2026-12-21T06:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-21T06:11:57.721Z",
+    "checkedAt": "2026-12-21T06:58:36.459Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-21T06:15:06.000Z",
+  "weatherObservedAt": "2026-12-21T07:07:38.000Z",
   "currentWeather": {
-    "temp": 47.68,
-    "feels_like": 44.85,
+    "temp": 47.88,
+    "feels_like": 45.19,
     "description": "clear sky",
-    "wind_speed": 6.11,
-    "wind_deg": 161,
-    "gust": 10.89,
+    "wind_speed": 5.91,
+    "wind_deg": 160,
+    "gust": 10.29,
     "sunrise": "07:08 AM",
     "sunset": "05:16 PM",
     "dayOrNight": "night",
-    "humidity": 84,
+    "humidity": 87,
     "uv_index": 0,
-    "pressure": 1019,
+    "pressure": 1018,
     "moon_phase": 0.41,
     "visibility": 10000,
-    "dew_point": 43.09
+    "dew_point": 44.2
   },
   "fiveDayWeather": [
     {
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1008,
       "moon_phase": 0.5,
       "dew_point": 33.19,
-      "visibility": 9546
+      "visibility": 9349
     },
     {
       "date": "Thursday",
@@ -110,17 +110,16 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1019,
-    1019,
-    1019,
     1018,
     1018,
-    1017
+    1018,
+    1017,
+    1017,
+    1018
   ],
   "fishingReport": {
-    "date": "Reports on hold",
-    "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
-    "status": "on-hold",
-    "checkedAt": "2026-12-21T06:15:10.060Z"
+    "date": "Unavailable",
+    "report": "Fishing report unavailable. Check TPWD for the latest report.",
+    "status": "unavailable"
   }
 };
