@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.64,
+      "level": 167.65,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-22T10:45:00+00:00",
+      "observedAt": "2026-12-22T11:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-22T11:05:11.624Z",
+    "checkedAt": "2026-12-22T11:53:25.389Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-22T11:05:27.000Z",
+  "weatherObservedAt": "2026-12-22T12:08:30.000Z",
   "currentWeather": {
-    "temp": 58.15,
-    "feels_like": 58.14,
+    "temp": 58.84,
+    "feels_like": 58.93,
     "description": "overcast clouds",
     "wind_speed": 9.01,
-    "wind_deg": 145,
-    "gust": 17.16,
+    "wind_deg": 143,
+    "gust": 17.11,
     "sunrise": "07:09 AM",
     "sunset": "05:16 PM",
     "dayOrNight": "night",
-    "humidity": 95,
+    "humidity": 96,
     "uv_index": 0,
-    "pressure": 1011,
+    "pressure": 1010,
     "moon_phase": 0.45,
     "visibility": 10000,
-    "dew_point": 56.73
+    "dew_point": 57.7
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1007,
       "moon_phase": 0.5,
       "dew_point": 34.48,
-      "visibility": 8048
+      "visibility": 7841
     },
     {
       "date": "Thursday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1026,
       "moon_phase": 0.53,
       "dew_point": 17.62,
-      "visibility": 9675
+      "visibility": 9883
     },
     {
       "date": "Friday",
@@ -110,16 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1011,
-    1011,
-    1011,
     1010,
     1010,
-    1010
+    1010,
+    1010,
+    1010,
+    1009
   ],
   "fishingReport": {
-    "date": "Unavailable",
-    "report": "Fishing report unavailable. Check TPWD for the latest report.",
-    "status": "unavailable"
+    "date": "Reports on hold",
+    "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
+    "status": "on-hold",
+    "checkedAt": "2026-12-22T12:08:32.385Z"
   }
 };
