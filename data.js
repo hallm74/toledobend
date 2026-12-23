@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.86,
+      "level": 167.9,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-23T12:00:00+00:00",
+      "observedAt": "2026-12-23T12:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-23T12:07:24.845Z",
+    "checkedAt": "2026-12-23T12:56:52.037Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-23T12:09:05.000Z",
+  "weatherObservedAt": "2026-12-23T13:06:09.000Z",
   "currentWeather": {
-    "temp": 58.32,
-    "feels_like": 58.26,
-    "description": "overcast clouds",
-    "wind_speed": 10.58,
-    "wind_deg": 308,
-    "gust": 19.53,
+    "temp": 56.64,
+    "feels_like": 56.34,
+    "description": "light rain",
+    "wind_speed": 8.5,
+    "wind_deg": 301,
+    "gust": 14.74,
     "sunrise": "07:09 AM",
     "sunset": "05:17 PM",
     "dayOrNight": "night",
-    "humidity": 94,
+    "humidity": 92,
     "uv_index": 0,
-    "pressure": 1001,
+    "pressure": 1003,
     "moon_phase": 0.5,
     "visibility": 10000,
-    "dew_point": 56.61
+    "dew_point": 54.36
   },
   "fiveDayWeather": [
     {
@@ -108,27 +108,19 @@ const data = {
       "visibility": "Unavailable"
     }
   ],
-  "weatherAlerts": [
-    {
-      "event": "Severe Thunderstorm Watch",
-      "start": "6:54:00 AM",
-      "end": "1:00:00 PM",
-      "description": "SEVERE THUNDERSTORM WATCH 737 REMAINS VALID UNTIL 7 AM CST THIS\nMORNING FOR THE FOLLOWING AREAS\n\nIN LOUISIANA THIS WATCH INCLUDES 7 PARISHES\n\nIN CENTRAL LOUISIANA\n\nRAPIDES\n\nIN SOUTHWEST LOUISIANA\n\nALLEN                 BEAUREGARD            CALCASIEU\nCAMERON               JEFFERSON DAVIS\n\nIN WEST CENTRAL LOUISIANA\n\nVERNON\n\nIN TEXAS THIS WATCH INCLUDES 6 COUNTIES\n\nIN SOUTHEAST TEXAS\n\nHARDIN                JASPER                JEFFERSON\nNEWTON                ORANGE                TYLER\n\nTHIS INCLUDES THE CITIES OF ALEXANDRIA, BEAUMONT, BLEAKWOOD,\nBRIDGE CITY, BUNA, BUNDICK LAKE, BURKEVILLE, CALL, DE RIDDER,\nFARRSVILLE, FIELDS, FORT POLK, FRED, GIST, HACKBERRY, HATHAWAY,\nHILLISTER, HOLLY SPRINGS, IVANHOE, JAMESTOWN, JASPER, JENNINGS,\nJOHNSON BAYOU, KINDER, KIRBYVILLE, LAKE ARTHUR, LAKE CHARLES,\nLEESVILLE, LUMBERTON, MAGNOLIA SPRINGS, MT. UNION, NEWTON,\nOAKDALE, ORANGE, ORETTA, PICKERING, PINEVILLE, ROANOKE,\nSABINE PASS, SEA RIM STATE PARK, SILSBEE, SLAGLE, SPURGER,\nSULPHUR, TOPSY, TOWN BLUFF, VIDOR, WARREN, WELSH, WIERGATE,\nAND WOODVILLE.",
-      "sender": "NWS Lake Charles LA"
-    }
-  ],
+  "weatherAlerts": [],
   "barometricPressureHistory": [
-    1001,
-    1001,
-    1002,
     1003,
+    1003,
+    1004,
     1005,
-    1006
+    1005,
+    1007
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-23T12:09:07.778Z"
+    "checkedAt": "2026-12-23T13:06:10.416Z"
   }
 };
