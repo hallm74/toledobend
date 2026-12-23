@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.9,
+      "level": 167.8,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-23T13:45:00+00:00",
+      "observedAt": "2026-12-23T14:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-23T14:05:59.134Z",
+    "checkedAt": "2026-12-23T15:05:40.661Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-23T14:05:59.000Z",
+  "weatherObservedAt": "2026-12-23T15:05:41.000Z",
   "currentWeather": {
-    "temp": 54.66,
-    "feels_like": 54.16,
-    "description": "overcast clouds",
-    "wind_speed": 9.71,
-    "wind_deg": 302,
-    "gust": 18.1,
+    "temp": 54.64,
+    "feels_like": 54.03,
+    "description": "few clouds",
+    "wind_speed": 8.16,
+    "wind_deg": 287,
+    "gust": 15.75,
     "sunrise": "07:09 AM",
     "sunset": "05:17 PM",
     "dayOrNight": "day",
-    "humidity": 92,
-    "uv_index": 0.14,
-    "pressure": 1004,
+    "humidity": 90,
+    "uv_index": 0.84,
+    "pressure": 1005,
     "moon_phase": 0.5,
-    "visibility": 5035,
-    "dew_point": 52.39
+    "visibility": 10000,
+    "dew_point": 51.78
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1025,
       "moon_phase": 0.53,
       "dew_point": 18.64,
-      "visibility": 9793
+      "visibility": 10000
     },
     {
       "date": "Friday",
@@ -110,10 +110,10 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1004,
-    1004,
     1005,
     1005,
+    1005,
+    1006,
     1006,
     1006
   ],
@@ -121,6 +121,6 @@ const data = {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-23T14:06:00.893Z"
+    "checkedAt": "2026-12-23T15:05:42.163Z"
   }
 };
