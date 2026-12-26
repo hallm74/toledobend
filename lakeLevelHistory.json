@@ -6,10 +6,10 @@
       "level": 167.62,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-26T12:00:00+00:00",
+      "observedAt": "2026-12-26T12:30:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-26T12:07:49.326Z",
+    "checkedAt": "2026-12-26T12:49:46.525Z",
     "refreshUnavailable": false
   }
 ]
