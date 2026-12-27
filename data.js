@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.57,
+      "level": 167.6,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-26T22:45:00+00:00",
+      "observedAt": "2026-12-27T00:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-26T22:53:26.342Z",
+    "checkedAt": "2026-12-27T00:15:17.454Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-26T23:04:58.000Z",
+  "weatherObservedAt": "2026-12-27T00:17:46.000Z",
   "currentWeather": {
-    "temp": 60.4,
-    "feels_like": 59.52,
-    "description": "overcast clouds",
-    "wind_speed": 12.17,
-    "wind_deg": 173,
-    "gust": 23.2,
+    "temp": 58.53,
+    "feels_like": 57.65,
+    "description": "broken clouds",
+    "wind_speed": 13.13,
+    "wind_deg": 176,
+    "gust": 25.37,
     "sunrise": "07:11 AM",
     "sunset": "05:18 PM",
-    "dayOrNight": "day",
-    "humidity": 72,
+    "dayOrNight": "night",
+    "humidity": 76,
     "uv_index": 0,
-    "pressure": 1020,
+    "pressure": 1021,
     "moon_phase": 0.6,
-    "visibility": 7261,
-    "dew_point": 51.35
+    "visibility": 10000,
+    "dew_point": 51.01
   },
   "fiveDayWeather": [
     {
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1027,
       "moon_phase": 0.64,
       "dew_point": 37.51,
-      "visibility": 9886
+      "visibility": 10000
     },
     {
       "date": "Monday",
@@ -110,17 +110,17 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1020,
-    1020,
-    1020,
     1021,
     1021,
-    1021
+    1021,
+    1021,
+    1021,
+    1022
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-26T23:04:59.669Z"
+    "checkedAt": "2026-12-27T00:17:48.498Z"
   }
 };
