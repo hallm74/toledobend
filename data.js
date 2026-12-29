@@ -3,33 +3,33 @@ const data = {
     "reading": {
       "station": "USGS-08025350",
       "parameter": "62614",
-      "level": 167.71,
+      "level": 167.7,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-29T20:45:00+00:00",
+      "observedAt": "2026-12-29T21:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-29T21:05:48.096Z",
+    "checkedAt": "2026-12-29T22:05:19.020Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-29T21:05:48.000Z",
+  "weatherObservedAt": "2026-12-29T22:05:19.000Z",
   "currentWeather": {
-    "temp": 57.54,
-    "feels_like": 54.64,
+    "temp": 57.02,
+    "feels_like": 54.21,
     "description": "overcast clouds",
-    "wind_speed": 3.42,
+    "wind_speed": 3.24,
     "wind_deg": 329,
-    "gust": 9.4,
+    "gust": 7.43,
     "sunrise": "07:12 AM",
     "sunset": "05:20 PM",
     "dayOrNight": "day",
-    "humidity": 35,
-    "uv_index": 0.94,
+    "humidity": 38,
+    "uv_index": 0.33,
     "pressure": 1021,
     "moon_phase": 0.71,
     "visibility": 10000,
-    "dew_point": 30.34
+    "dew_point": 31.73
   },
   "fiveDayWeather": [
     {
@@ -115,12 +115,12 @@ const data = {
     1021,
     1022,
     1022,
-    1022
+    1023
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-29T21:05:51.367Z"
+    "checkedAt": "2026-12-29T22:05:20.956Z"
   }
 };
