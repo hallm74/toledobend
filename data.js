@@ -6,21 +6,21 @@ const data = {
       "level": 167.65,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2026-12-31T06:45:00+00:00",
+      "observedAt": "2026-12-31T08:00:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2026-12-31T06:52:07.773Z",
+    "checkedAt": "2026-12-31T08:08:38.680Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2026-12-31T07:06:39.000Z",
+  "weatherObservedAt": "2026-12-31T08:08:39.000Z",
   "currentWeather": {
-    "temp": 34.72,
-    "feels_like": 29.89,
+    "temp": 34.03,
+    "feels_like": 28.67,
     "description": "clear sky",
-    "wind_speed": 5.46,
-    "wind_deg": 144,
-    "gust": 9.4,
+    "wind_speed": 5.97,
+    "wind_deg": 143,
+    "gust": 10.36,
     "sunrise": "07:12 AM",
     "sunset": "05:21 PM",
     "dayOrNight": "night",
@@ -29,7 +29,7 @@ const data = {
     "pressure": 1023,
     "moon_phase": 0.78,
     "visibility": 10000,
-    "dew_point": 32.63
+    "dew_point": 31.96
   },
   "fiveDayWeather": [
     {
@@ -115,12 +115,12 @@ const data = {
     1023,
     1023,
     1023,
-    1023
+    1024
   ],
   "fishingReport": {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2026-12-31T07:06:40.877Z"
+    "checkedAt": "2026-12-31T08:08:41.875Z"
   }
 };
