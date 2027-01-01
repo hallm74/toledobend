@@ -6,36 +6,36 @@ const data = {
       "level": 167.66,
       "unit": "ft",
       "datum": "NGVD 1929",
-      "observedAt": "2027-01-01T00:00:00+00:00",
+      "observedAt": "2027-01-01T00:45:00+00:00",
       "provisional": true
     },
-    "checkedAt": "2027-01-01T00:13:40.655Z",
+    "checkedAt": "2027-01-01T01:06:21.596Z",
     "refreshUnavailable": false
   },
   "weatherStatus": "available",
-  "weatherObservedAt": "2027-01-01T00:18:12.000Z",
+  "weatherObservedAt": "2027-01-01T01:06:22.000Z",
   "currentWeather": {
-    "temp": 60.51,
-    "feels_like": 59.36,
-    "description": "overcast clouds",
-    "wind_speed": 8.75,
-    "wind_deg": 161,
-    "gust": 16.2,
+    "temp": 58.55,
+    "feels_like": 57.34,
+    "description": "broken clouds",
+    "wind_speed": 9.01,
+    "wind_deg": 164,
+    "gust": 17.13,
     "sunrise": "07:12 AM",
     "sunset": "05:21 PM",
     "dayOrNight": "night",
-    "humidity": 66,
+    "humidity": 69,
     "uv_index": 0,
-    "pressure": 1020,
+    "pressure": 1021,
     "moon_phase": 0.78,
     "visibility": 10000,
-    "dew_point": 49.12
+    "dew_point": 48.43
   },
   "fiveDayWeather": [
     {
       "date": "Friday",
       "high": 68.97,
-      "low": 50.88,
+      "low": 51.94,
       "description": "light rain",
       "wind_speed": 11.39,
       "wind_deg": 184,
@@ -45,7 +45,7 @@ const data = {
       "pressure": 1021,
       "moon_phase": 0.81,
       "dew_point": 61.45,
-      "visibility": 9768
+      "visibility": 9757
     },
     {
       "date": "Saturday",
@@ -60,7 +60,7 @@ const data = {
       "pressure": 1019,
       "moon_phase": 0.84,
       "dew_point": 58.01,
-      "visibility": 9919
+      "visibility": 9930
     },
     {
       "date": "Sunday",
@@ -110,9 +110,9 @@ const data = {
   ],
   "weatherAlerts": [],
   "barometricPressureHistory": [
-    1020,
-    1020,
-    1020,
+    1021,
+    1021,
+    1021,
     1021,
     1021,
     1021
@@ -121,6 +121,6 @@ const data = {
     "date": "Reports on hold",
     "report": "TPWD weekly fishing reports are currently on hold while the agency updates its data collection methods. Past reports remain available at TPWD.",
     "status": "on-hold",
-    "checkedAt": "2027-01-01T00:18:14.431Z"
+    "checkedAt": "2027-01-01T01:06:23.656Z"
   }
 };
